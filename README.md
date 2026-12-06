@@ -1,8 +1,17 @@
 # Guilherme Verneck
 
-Matemática Computacional @ UNIFESP São José dos Campos · formatura prevista em dez/2027
+Matemática Computacional @ UNIFESP São José dos Campos · formatura prevista em dez/2028
 
-Trabalho com otimização, econometria e álgebra linear computacional, e quero levar modelagem quantitativa para o mercado financeiro. Hoje faço iniciação científica sobre a matemática das redes neurais.
+## Sobre mim
+
+Sou do Rio de Janeiro e estudo Matemática Computacional na UNIFESP, em São José dos Campos. Gosto de pegar um problema real, escrever o modelo matemático e resolver no computador. Meus projetos até aqui foram de otimização linear, econometria e álgebra linear computacional, e quero levar esse tipo de modelagem quantitativa para o mercado financeiro.
+
+Fora das disciplinas:
+
+- **Iniciação científica** em Redes Neurais Artificiais (desde jul/2026), estudando a matemática por trás delas: análise funcional, dinâmica do treinamento e otimização não convexa.
+- **Desenvolvedor web** na SciTec Jr (Tec&Soft), com sites em HTML, CSS e JavaScript e back-end em Node.js/Express.
+- **Monitor** de Cálculo, Séries e EDOs. Atendo alunos toda semana e preparo listas de exercícios em LaTeX.
+- **Bolsista PIBEX** (jul/2025 a fev/2026). Liderei uma equipe de cerca de 6 pessoas que ensinava raciocínio lógico com jogos numa escola pública e preparava aulas para a OBI.
 
 ---
 
@@ -37,7 +46,12 @@ Protótipo de e-commerce. Trabalhei no front-end e em parte do back-end.
 
 ## Ferramentas
 
-Python (NumPy, Pandas, Matplotlib) · R · Julia (JuMP) · Gurobi · C · HTML/CSS/JavaScript · LaTeX
+- **Linguagens:** Python (NumPy, Pandas, Matplotlib), R, Julia, C
+- **Otimização:** JuMP e Gurobi para Programação Linear, análise de sensibilidade e preços-sombra
+- **Estatística e econometria:** regressão linear simples e múltipla (MQO), erros-padrão robustos (HC1), diagnóstico de resíduos e seleção de modelos em R (car, lmtest, sandwich, olsrr)
+- **Álgebra linear computacional:** autovalores, PCA e projeções em NumPy
+- **Web:** HTML, CSS, JavaScript, Node.js/Express
+- **Escrita científica e versionamento:** LaTeX/Overleaf, Git/GitHub
 
 ## Contato
 
