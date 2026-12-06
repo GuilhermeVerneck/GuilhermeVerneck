@@ -21,6 +21,7 @@ Sou um estudante de Matemática Computacional fascinado pela interseção entre 
 - 🔗 [**Otimização de Produção — Projeto Ball**](https://github.com/GuilhermeVerneck/Projeto-de-Programa-o-Linear) — modelagem de Programação Linear (Julia/Gurobi) para planejamento logístico-produtivo multi-planta
 - 🔗 [**Eigenfaces — Reconhecimento Facial com PCA**](https://github.com/GuilhermeVerneck/Projeto-PCA) — implementação de PCA em Python para controle de acesso facial
 - 🔗 [**Acesso Financeiro e Qualidade de Vida**](https://github.com/GuilhermeVerneck/acesso-financeiro-qualidade-vida) — artigo de econometria com microdados da POF 2017-2018
+- 🔗 [**Gravidez na Adolescência nos Municípios Brasileiros**](https://github.com/GuilhermeVerneck/Trabalho-Regress-o) — regressão linear múltipla em R sobre 5.103 municípios (SINASC, CNES, e-Gestor APS e Censo 2022), R² ajustado de 0,487 (grupo)
 - 🔗 [**Loja de Discos — SciTecJr**](https://vinyl-store-ej.onrender.com) — protótipo de e-commerce (Node.js/Express), projeto em grupo na empresa júnior
 
 ### 🌱 O que estou aprendendo agora
